@@ -2,7 +2,7 @@
 
 ## US Accidents (2016-2023)
 
-The original dataset is not included in this repository because of its large file size.
+The original dataset is not included in this repository because of its large file size (2.84 GB)
 
 ### Source
 
