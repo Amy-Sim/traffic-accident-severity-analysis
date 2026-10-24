@@ -1,0 +1,33 @@
+Feature,Decision,Action_Taken,Reason
+Severity,Keep,No transformation,Target variable
+Start_Lat,Keep,No transformation,Continuous geographic information
+Start_Lng,Keep,No transformation,Continuous geographic information
+City,Keep,Missing values replaced with 'Unknown',Detailed location; high cardinality handled later
+County,Keep,No transformation,Regional location information
+State,Keep,No transformation,Clear geographic severity differences
+Distance(km),Keep,Converted from miles to kilometers,Strong separation across severity levels
+Bump,Keep,No transformation,Road-context feature
+Crossing,Keep,No transformation,Road-context feature
+Give_Way,Keep,No transformation,Road-context feature
+Junction,Keep,No transformation,Clear severity distribution differences
+No_Exit,Keep,No transformation,Road-context feature
+Railway,Keep,No transformation,Road-context feature
+Roundabout,Keep,No transformation,Road-context feature
+Traffic_Signal,Keep,No transformation,Road-context feature
+Wind_Chill(C),Keep,Converted from Fahrenheit to Celsius,Some severity separation
+Humidity(%),Keep,No transformation,Potential interaction with weather
+Pressure(hPa),Keep,Invalid values replaced with NaN; converted from inHg to hPa,Potential predictive information
+Visibility(km),Keep,Converted from miles to kilometers,Potential tail/nonlinear effects
+Wind_Direction,Keep,Standardized equivalent direction labels; missing values → 'Unknown',Standardized categorical weather feature
+Wind_Speed(kmh),Keep,Invalid values replaced with NaN; converted from mph to km/h,Potential nonlinear effects
+Precipitation(mm),Keep,Converted from inches to millimeters,Potential extreme-weather information
+Weather_Group,Keep,Grouped 144 detailed weather conditions; missing values → 'Unknown',Reduced weather categories
+Year,Keep,Derived from Start_Time,Temporal trend information
+Month,Keep,Derived from Start_Time,Seasonal information
+Weekday,Keep,Derived from Start_Time,Weekly pattern information
+Hour,Keep,Derived from Start_Time,Detailed time information
+Time_of_Day,Keep,Derived from Start_Time; grouped into 4 periods,Broad time-period information
+Start_Time,Drop after engineering,Converted using mixed-format parsing; used to derive time features,Replaced by engineered time features
+Weather_Condition,Drop after grouping,Used to create Weather_Group,Replaced by Weather_Group
+End_Time,Drop,Excluded from candidate dataset,Future information at prediction time
+Duration,Drop,Not created/used,Potential future-information leakage
