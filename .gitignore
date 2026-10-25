@@ -13,3 +13,5 @@ __pycache__/
 
 # Large raw dataset
 data/raw/
+
+data/

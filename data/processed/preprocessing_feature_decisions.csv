@@ -1,33 +1,20 @@
-Feature,Decision,Action_Taken,Reason
-Severity,Keep,No transformation,Target variable
-Start_Lat,Keep,No transformation,Continuous geographic information
-Start_Lng,Keep,No transformation,Continuous geographic information
-City,Keep,Missing values replaced with 'Unknown',Detailed location; high cardinality handled later
-County,Keep,No transformation,Regional location information
-State,Keep,No transformation,Clear geographic severity differences
-Distance(km),Keep,Converted from miles to kilometers,Strong separation across severity levels
-Bump,Keep,No transformation,Road-context feature
-Crossing,Keep,No transformation,Road-context feature
-Give_Way,Keep,No transformation,Road-context feature
-Junction,Keep,No transformation,Clear severity distribution differences
-No_Exit,Keep,No transformation,Road-context feature
-Railway,Keep,No transformation,Road-context feature
-Roundabout,Keep,No transformation,Road-context feature
-Traffic_Signal,Keep,No transformation,Road-context feature
-Wind_Chill(C),Keep,Converted from Fahrenheit to Celsius,Some severity separation
-Humidity(%),Keep,No transformation,Potential interaction with weather
-Pressure(hPa),Keep,Invalid values replaced with NaN; converted from inHg to hPa,Potential predictive information
-Visibility(km),Keep,Converted from miles to kilometers,Potential tail/nonlinear effects
-Wind_Direction,Keep,Standardized equivalent direction labels; missing values → 'Unknown',Standardized categorical weather feature
-Wind_Speed(kmh),Keep,Invalid values replaced with NaN; converted from mph to km/h,Potential nonlinear effects
-Precipitation(mm),Keep,Converted from inches to millimeters,Potential extreme-weather information
-Weather_Group,Keep,Grouped 144 detailed weather conditions; missing values → 'Unknown',Reduced weather categories
-Year,Keep,Derived from Start_Time,Temporal trend information
-Month,Keep,Derived from Start_Time,Seasonal information
-Weekday,Keep,Derived from Start_Time,Weekly pattern information
-Hour,Keep,Derived from Start_Time,Detailed time information
-Time_of_Day,Keep,Derived from Start_Time; grouped into 4 periods,Broad time-period information
-Start_Time,Drop after engineering,Converted using mixed-format parsing; used to derive time features,Replaced by engineered time features
-Weather_Condition,Drop after grouping,Used to create Weather_Group,Replaced by Weather_Group
-End_Time,Drop,Excluded from candidate dataset,Future information at prediction time
-Duration,Drop,Not created/used,Potential future-information leakage
+Feature,Decision,Reason
+Severity,Keep,Classification target
+"Start_Lat, Start_Lng",Keep,Geographic features
+"City, County, State",Keep,Location features; high cardinality handled later
+Road context features,Keep,Road characteristics
+Temperature(C),Keep,Converted from Fahrenheit
+Humidity(%),Keep,Weather measurement
+Pressure(hPa),Keep,Invalid values set to NaN; converted to hPa
+Visibility(km),Keep,Converted from miles
+Wind_Direction,Keep,Standardized labels; missing values filled
+Wind_Speed(km/h),Keep,Invalid values set to NaN; converted to km/h
+Precipitation(mm),Keep,Converted from inches
+Weather_Group,Keep,Grouped weather conditions
+"Year, Month, Weekday, Hour, Time_of_Day",Keep,Engineered time features
+Start_Time,Drop,Replaced by engineered time features
+Weather_Condition,Drop,Replaced by Weather_Group
+Wind_Chill(F),Drop,Highly correlated with temperature
+Distance(mi),Drop,Potential target leakage
+"End_Time, Duration",Drop,Potential future-information leakage
+Turning_Loop,Drop,Constant feature
