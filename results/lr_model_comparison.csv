@@ -1,0 +1,5 @@
+Stage,Macro-F1
+Initial balanced model,0.29181744166915263
+Class-weight tuning,0.3758873052599641
+Regularization tuning,0.3758873052599641
+Feature interaction tuning,0.37695095520108574
