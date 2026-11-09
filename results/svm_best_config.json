@@ -1,0 +1,11 @@
+{
+    "model": "LinearSVC",
+    "C": 0.1,
+    "class_weight_alpha": 1.0,
+    "max_iter": 5000,
+    "dual": false,
+    "random_state": 42,
+    "mean_cv_macro_f1": 0.3666929977825092,
+    "mean_cv_accuracy": 0.7548440000000001,
+    "mean_cv_balanced_accuracy": 0.3689052188988636
+}
