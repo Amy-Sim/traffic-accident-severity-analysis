@@ -1,0 +1,11 @@
+{
+    "model": "DecisionTreeClassifier",
+    "max_depth": 20,
+    "min_samples_leaf": 10,
+    "min_samples_split": 100,
+    "class_weight_alpha": 0.25,
+    "random_state": 42,
+    "mean_cv_macro_f1": 0.48754891782864807,
+    "mean_cv_accuracy": 0.7972859999999999,
+    "mean_cv_balanced_accuracy": 0.5813905325971767
+}
