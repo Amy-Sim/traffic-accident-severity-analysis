@@ -1,0 +1,16 @@
+{
+    "max_depth": 3,
+    "n_estimators": 100,
+    "learning_rate": 0.5,
+    "balance_strength": 0.5,
+    "random_state": 42,
+    "selection_metric": "macro_f1",
+    "cv_folds": 5,
+    "class_order": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "sample_weight_strategy": "blended_balanced"
+}
