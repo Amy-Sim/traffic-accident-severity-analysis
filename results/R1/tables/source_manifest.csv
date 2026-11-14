@@ -1,0 +1,15 @@
+purpose,source_csv,exists
+Base CV,results\svm_final_cv.csv,True
+Base CV,results\RandomForest\cv_results.csv,True
+Base CV,results\lr_final_cv.csv,True
+Base CV,results\dt_final_cv.csv,True
+Base CV,results\AdaBoost\cv_results.csv,True
+Base CV,results\LightGBM\cv_results.csv,True
+Class-wise F1,results\svm_final_classification_report.csv,True
+Class-wise F1,results\RandomForest\classification_report.csv,True
+Class-wise F1,results\lr_final_classification_report.csv,True
+Class-wise F1,results\dt_final_classification_report.csv,True
+Class-wise F1,results\AdaBoost\classification_report.csv,True
+Class-wise F1,results\LightGBM\classification_report.csv,True
+Stacking holdout,results\Stacking\holdout_comparison.csv,True
+Bootstrap,results\Stacking\bootstrap_macro_f1_difference.csv,True
