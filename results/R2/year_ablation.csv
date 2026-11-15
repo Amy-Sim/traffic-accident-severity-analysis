@@ -1,0 +1,3 @@
+model,macro_f1,accuracy
+Random Forest — all 76 predictors,0.5181118544040026,0.76785
+Random Forest — without Year,0.44546925816019,0.7321

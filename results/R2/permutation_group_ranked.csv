@@ -1,0 +1,4 @@
+group,n_columns,mean_drop,std_drop
+State (all indicators),49,0.04454056385337161,0.003179858425304349
+Time of day (all indicators),4,0.01624489327910093,0.003697996694287639
+Weather group (all indicators),8,0.001564342653897895,0.003122370875309556
