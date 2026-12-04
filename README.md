@@ -56,7 +56,7 @@ The following notebooks contain saved results, figures, and documented implement
 
 | Notebook | Contents                                                                                      | Executed Kaggle notebook                                                                    |
 | -------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| N01      | EDA, preprocessing, feature selection, and outlier detection                                  | [View Notebook 01](https://www.kaggle.com/code/amys17/01-final-01-eda-preprocessing-kaggle) |
+| N01      | EDA, preprocessing, feature selection, and outlier detection                                  | [View Notebook 01](https://www.kaggle.com/code/amys17/00-final-01-eda-preprocessing-kaggle) |
 | N02      | Classification, cross-validation, hyperparameter tuning, ROC analysis, and feature importance | [View Notebook 02](https://www.kaggle.com/code/amys17/00-final-02-classification-kaggle)    |
 | N03      | K-Means, DBSCAN, clustering evaluation, and comparative analysis                              | [View Notebook 03](https://www.kaggle.com/code/amys17/00-final-03-clustering-kaggle)        |
 
