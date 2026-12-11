@@ -4,7 +4,6 @@
 
 An end-to-end machine learning project investigating traffic-impact severity in the United States using weather, road, geographic, and temporal characteristics. The project combines supervised classification, feature importance analysis, anomaly detection, and unsupervised clustering to evaluate predictive performance and explore accident patterns.
 
-Developed as a team project for CMPT 455 (Data Mining) at Simon Fraser University.
 
 ## Project at a glance
 
